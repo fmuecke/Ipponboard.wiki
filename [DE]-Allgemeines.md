@@ -27,6 +27,6 @@ Ecke bestimmt noch nicht perfekt. *Bitte helft mit es zu verbessern!*
 
 Fragen oder Verbesserungsvorschläge können an die folgenden Stellen gerichtet werden:
 
-> Homepage: <http://www.ipponboard.info>  
-> Bugtracking: [https://bitbucket.org/fmuecke/ipponboard/issues](https://bitbucket.org/fmuecke/ipponboard/issues)  
-> E-Mail: [ipponboardinfo ât gmail.com](mailto:ipponboardinfo@gmail.com)  
+> Homepage: <https://ipponboard.koe-judo.de>  
+> Bugtracking: [https://github.com/fmuecke/Ipponboard/issues](https://github.com/fmuecke/Ipponboard/issues)  
+> E-Mail: [ipponboardinfo ât gmail.com](mailto:ipponboardinfo@gmail.com)
