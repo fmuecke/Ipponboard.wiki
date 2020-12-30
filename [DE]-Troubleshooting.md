@@ -1,6 +1,6 @@
 # Hilfestellung zu gängigen Problemen (Troubleshooting)
 
-## Computer für Zweischirmbetrieb vorbereiten {#Anhang_DualView}
+## Computer für Zweischirmbetrieb vorbereiten
 
 Beim der Konfiguration des zweiten Bildschirms am Computer sind folgende
 Punkte unbedingt zu beachten:
