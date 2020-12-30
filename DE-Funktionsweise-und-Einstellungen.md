@@ -1,6 +1,3 @@
-
-# Funktionsweise & Einstellungen
-
 Ipponboard ist ein fortschrittliches Anzeigesystem für die Verwaltung von 
 Kampfzeit und  -punkten, das speziell für den Judowettkampf entwickelt 
 wurde. Bei der Entwicklung wurde und wird auf die folgenden Punkte 
@@ -16,8 +13,8 @@ die Kämpfer/Betreuer/Publikum und eine für die Zeitnehmer. Die Anzeige der
 Zeitnehmer ist dabei gespiegelt, damit sie besser zu den Kämpfern zugeordnet 
 werden kann.
 
+# Anzeigen
 
-## Anzeigen
 Ipponboard verwendet zwei angepasste Anzeigen um den Bedienern auf der einen und den Kämpfern/Kampfrichtern und Zuschauern auf der anderen Seite den bestmöglichen Komfort zu bieten.
 
 Jede Anzeige besteht im Wesentlichen aus fünf Bereichen: 
@@ -32,7 +29,7 @@ Jede Anzeige besteht im Wesentlichen aus fünf Bereichen:
 - Namen der Kämpfer
 
 
-### Primäre Anzeige
+## Primäre Anzeige
 
 Die primäre Anzeige dient als zentrale Steuereinheit für den 
 Ipponboard-Bediener. Auf ihr sind alle Informationen verfügbar und 
@@ -46,7 +43,7 @@ einstellbar:
 
 ![](images/primary_view-DE.jpg)
 
-### Sekundäre (externe) Anzeige
+## Sekundäre (externe) Anzeige
 
 Im Unterschied zur primären Anzeige werden auf der sekundären nur die für 
 das Kampfgeschehen wesentlichen Details angezeigt:
@@ -71,7 +68,7 @@ vorbereiten](#Anhang_DualView) nachzulesen.
 ![](images/secondary_view-2-DE.jpg)
 
 
-## Programmeinstellungen
+# Programmeinstellungen
 
 Die Programmeinstellungen finden Sie im Anwendungsmenü unter Einstellungen. 
 Sie bieten den Zugriff auf verschiedene allgemeine Optionen zur Anpassung 
@@ -90,38 +87,3 @@ Neben den allgemeinen Optionen lassen sich im Einstellungsmenü auch die
 Knöpfe des Gamepads neu belegen.
 
 ![](images/Einstellungen_Eingabe.png)
-
-
-# Anhang
-
-
-## Drittanbieterkomponenten {#Anhang_3rdParty}
-Ipponboard verwendet folgende Drittanbieterkomponenten, die unter den 
-angegebenen Arten lizensiert sind.
-
-- Qt Framework, [www.qtproject.org](http://www.qtproject.org)   
-	[LGPL](licenses/Qt/LICENSE.LGPL), 
-	[LGPL Exception](licenses/Qt/LGPL_EXCEPTION.txt), 
-	[Qt License Agreement](licenses/Qt/.LICENSE-DESKTOP)
-
-- Boost C++ libraries, [www.boost.org](http://www.boost.org)  
-	[Boost Software License](licenses/boost/LICENSE_1_0.txt)
-
-- Microsoft Visual C++ CRT  
-	[Visual Studio 2013 Redistributables License](licenses/MSVC/redist.txt)
-
-- JsonCpp, [github.com](https://github.com/open-source-parsers/jsoncpp)    
-	[MIT License](licenses/jasoncpp/LICENSE)
-
-- Sounddateien: Public Domain 2003
-
-- FamFam Flag icons, [www.famfamfam.com](http://www.famfamfam.com/archive/flag-icons-released/)  
-	[by Mark JamesPublic Domain](licenses/flags/readme.txt)
-
-- Fugue Icons, [Yusuke Kamiyamane](http://p.yusukekamiyamane.com/)    
-	[Creative Commons Attribution 3.0 license](http://creativecommons.org/licenses/by/3.0/), 
-	[copyright.txt](licenses/Fugue-iconset/copyright_fugue.txt),
-	[README.txt](licenses/Fugue-iconset/README.txt)
-
-- Tinytoml, [tinytoml](https://github.com/mayah/tinytoml)  
-	[BSD 2-clause](licenses/tinytoml/LICENSE)
